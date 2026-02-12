@@ -1,0 +1,16 @@
+Date,OrderID,Product,Category,Region,Revenue
+2023-01-01,1001,Laptop Pro,Electronics,North America,1200.00
+2023-01-02,1002,Wireless Mouse,Accessories,Europe,45.99
+2023-01-02,1003,Mechanical Keyboard,Accessories,Asia,150.00
+2023-01-03,1004,Gaming Monitor,Electronics,North America,350.00
+2023-01-04,1005,USB-C Hub,Accessories,North America,25.50
+2023-01-04,1006,Desk Lamp,Furniture,Europe,30.00
+2023-01-05,1007,Ergonomic Chair,Furniture,Asia,250.00
+2023-01-06,1008,Bluetooth Headphones,Electronics,Europe,199.99
+2023-01-07,1009,Webcam 4K,Electronics,North America,89.00
+2023-01-08,1010,Standing Desk,Furniture,North America,400.00
+2023-01-09,1011,External SSD 1TB,Electronics,Asia,120.00
+2023-01-10,1012,Monitor Arm,Accessories,Europe,65.00
+2023-01-11,1013,Smartphone Stand,Accessories,North America,15.00
+2023-01-12,1014,Gaming Console,Electronics,Asia,500.00
+2023-01-13,1015,Noise Cancelling Earbuds,Electronics,Europe,150.00
