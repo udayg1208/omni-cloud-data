@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: multi-cloud-backend
+    env: python
+    buildCommand: "cd backend && pip install -r requirements.txt"
+    startCommand: "cd backend && uvicorn main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+    disk:
+      name: sqlite-storage
+      mountPath: /opt/render/project/src/backend/storage
+      sizeGB: 1
